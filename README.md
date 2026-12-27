@@ -1,0 +1,33 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="VVERSAE icon"></p>
+<h1 align="center">VVERSAE</h1>
+<p align="center">A skincare web experience with 3D bottles you can turn.</p>
+
+<p align="center"><img src="assets/screen-1.png" width="820" alt="Home"></p>
+
+> A design concept. Products and prices are examples, nothing is sold and no medical claim is made. Not affiliated with any brand.
+
+## Features
+
+- Interactive 3D product pages
+- Catalogue and ingredient guide
+- Morning and evening routine quiz
+- Simulated cart in Indonesian and English
+
+## Screens
+
+<p align="center">
+<img src="assets/screen-2.png" width="410" alt="Catalogue">
+<img src="assets/screen-3.png" width="410" alt="Product page">
+</p>
+
+<p align="center">
+<img src="assets/screen-4.png" width="250" alt="Home on a phone">
+</p>
+
+## Stack
+
+React, TypeScript, Three.js.
+
+## Source
+
+The code is in a private repository.
