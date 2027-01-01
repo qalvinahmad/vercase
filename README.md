@@ -10,6 +10,8 @@
 
 ## Features
 
+- A 3D opening scene that moves from dehydrated to hydrated as you scroll
+- Full-screen makeup video
 - Interactive 3D product pages
 - Catalogue and ingredient guide
 - Morning and evening routine quiz
@@ -34,6 +36,10 @@ React, TypeScript, Three.js.
 
 - [Documentation](docs/README.md): features, platforms and how to try it
 - [Changelog](CHANGELOG.md): what changed and when
+
+## Credits
+
+Makeup video from [Mixkit](https://mixkit.co/free-stock-video/woman-using-makeup-385/), Stock Video Free License.
 
 ## Source
 
