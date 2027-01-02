@@ -1,6 +1,6 @@
 # VVERSAE documentation
 
-VVERSAE is a skincare web experience with 3D bottles you can turn. It has interactive 3D product pages, a catalogue and ingredient guide, a morning and evening routine quiz, and a simulated cart in Indonesian and English. It is a design concept: products and prices are examples, nothing is sold, no medical claim is made, and it is not affiliated with any brand.
+VVERSAE is a skincare web experience with 3D bottles you can turn. Its home page tells a 3D story that follows the scroll, from dehydrated to hydrated, in bright blue, white and grey, followed by a morning and night order, a full-screen makeup video, key ingredients and every bottle on one shelf. It also has interactive 3D product pages, a catalogue and ingredient guide, a routine quiz, and a simulated cart in Indonesian and English. It is a design concept: products and prices are examples, nothing is sold, no medical claim is made, and it is not affiliated with any brand.
 
 ## Contents
 
